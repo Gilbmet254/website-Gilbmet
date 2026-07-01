@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu } from 'lucide-react';
-import FullscreenMenu from './FullscreenMenu';
+import FullscreenMenu from "./FullScreenMenu";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
